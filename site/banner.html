@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>banner</title>
+<!-- Source of the LinkedIn cover (1584x396); not published (.assetsignore). The profile photo covers the
+     lower left, so the text sits on the right. To redraw: serve this folder (python -m http.server), then
+     chrome --headless=new --hide-scrollbars --window-size=1584,396 --screenshot=banner.png http://127.0.0.1:8000/banner.html -->
+<style>
+@font-face{font-family:'Inter';font-weight:400 700;src:url(/fonts/inter-latin.woff2) format('woff2')}
+@font-face{font-family:'Source Serif 4';font-weight:600;src:url(/fonts/source-serif-4-latin.woff2) format('woff2')}
+*{margin:0;box-sizing:border-box}
+html,body{width:1584px;height:396px;overflow:hidden}
+body{background:#1f3a5f;color:#fff;font-family:Inter,system-ui,sans-serif;position:relative}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:44px 44px}
+.glow{position:absolute;inset:0;background:radial-gradient(ellipse 60% 120% at 85% 40%,rgba(143,179,224,.35),transparent 70%)}
+.text{position:absolute;right:96px;top:0;bottom:0;width:1150px;display:flex;flex-direction:column;justify-content:center;align-items:flex-end;text-align:right}
+h2{font:600 54px/1.1 'Source Serif 4',Georgia,serif}
+.line{margin-top:18px;font-size:26px;color:#cfdcec}
+.tags{margin-top:26px;display:flex;gap:10px;justify-content:flex-end}
+.tags span{border:1.5px solid rgba(255,255,255,.35);border-radius:9px;padding:7px 14px;font-size:20px;font-weight:600}
+.urls{margin-top:26px;font-size:22px;color:#8fb3e0;font-weight:600}
+</style>
+<div class="grid"></div>
+<div class="glow"></div>
+<div class="text">
+  <h2>Frontend Lead · AI-native engineering</h2>
+  <div class="line">Agents write the code; the spec, the decisions and the review are mine</div>
+  <div class="tags"><span>Claude Code</span><span>MCP</span><span>Agentic RAG</span><span>React</span><span>TypeScript</span></div>
+  <div class="urls">cv.olegsuv.dev · olegsuv.dev</div>
+</div>
