@@ -1,6 +1,6 @@
 # Oleh Suvorov — CV
 
-> Frontend Lead in Valencia, Spain (residence and work permit). Sixteen years in web development, the last three leading frontend; since 03/2024 owns the entire frontend of a payments fintech (Concryt) solo. Works with AI coding agents (Claude Code) the way a lead works with a team: spec first, the product and infrastructure calls his, every change at work reviewed.
+> Frontend Lead in Castellón, Spain (residence and work permit). Sixteen years in web development, the last three leading frontend; since 03/2024 owns the entire frontend of a payments fintech (Concryt) solo. Works with AI coding agents (Claude Code) the way a lead works with a team: spec first, the product and infrastructure calls his, every change at work reviewed.
 
 The CV is one HTML page, with the same content as a PDF. Contact: olegsuv@gmail.com.
 

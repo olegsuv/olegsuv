@@ -1,4 +1,4 @@
-### Oleh Suvorov — Frontend Lead, Valencia
+### Oleh Suvorov — Frontend Lead, Castellón
 
 Sixteen years in web development; the whole frontend of [Concryt](https://concryt.io/), a payments fintech, solo.
 Coding agents (Claude Code) write the code. At work I review all of it — every intermediate change and the final merge
